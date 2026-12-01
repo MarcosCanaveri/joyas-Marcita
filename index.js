@@ -1,5 +1,8 @@
 import express from "express";
 import productsRouter from "./src/routes/products.routes.js";
+import authRouter from "./src/routes/auth.routes.js";
+import bodyParser from "body-parser";
+
 
 const app = express();
 
@@ -17,6 +20,9 @@ app.use((req, res, next) => {
   next();
 });
 
+app.use(bodyParser.json());
+
+app.use('/api/auth', authRouter);
 app.use('/api', productsRouter);
 
 app.get("/users/:id", (req, res) => {

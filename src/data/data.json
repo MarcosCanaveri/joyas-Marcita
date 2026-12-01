@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Producto 1",
+        "price": 10.99,
+        "category": "Plata"
+    },
+    {
+        "id": 2,
+        "name": "Producto 2",
+        "price": 19.99,
+        "category": "Oro"
+    },
+    {
+        "id": 3,
+        "name": "Producto 3",
+        "price": 5.99,
+        "category": "Plata"
+    }
+]
+
+
